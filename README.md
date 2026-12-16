@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/guimaraesleiteg-png/guimaraesleiteg-png/119896e287dc82a3c38d59262327fb7cf1a382be/assets/banner.gif" width="100%" alt="Banner em pixel art" />
+<img src="https://raw.githubusercontent.com/guimaraesleiteg-png/guimaraesleiteg-png/50047a45c768a0df812eceaef4c03a55b4c1b72e/assets/banner.gif" width="100%" alt="Banner em pixel art" />
 
-<img src="https://raw.githubusercontent.com/guimaraesleiteg-png/guimaraesleiteg-png/119896e287dc82a3c38d59262327fb7cf1a382be/assets/holo-card.svg" width="100%" alt="Carta holográfica de Gustavo Guimarães Leite" />
+<img src="https://raw.githubusercontent.com/guimaraesleiteg-png/guimaraesleiteg-png/50047a45c768a0df812eceaef4c03a55b4c1b72e/assets/holo-card.svg" width="100%" alt="Carta holográfica de Gustavo Guimarães Leite" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=500&size=20&duration=3000&pause=800&color=C8C8C8&center=true&vCenter=true&width=650&lines=Desenvolvedor+full-stack;Sistemas+financeiros+e+fiscais+para+escrit%C3%B3rios+cont%C3%A1beis;NFS-e+nacional+com+IBS%2FCBS;Concilia%C3%A7%C3%A3o+banc%C3%A1ria%2C+boletos+e+Pix" alt="Apresentação" />
 
-<img src="https://raw.githubusercontent.com/guimaraesleiteg-png/guimaraesleiteg-png/119896e287dc82a3c38d59262327fb7cf1a382be/assets/sinais.svg" width="100%" alt="Sinais do perfil" />
+<img src="https://raw.githubusercontent.com/guimaraesleiteg-png/guimaraesleiteg-png/50047a45c768a0df812eceaef4c03a55b4c1b72e/assets/sinais.svg" width="100%" alt="Sinais do perfil" />
 
-<img src="https://raw.githubusercontent.com/guimaraesleiteg-png/guimaraesleiteg-png/119896e287dc82a3c38d59262327fb7cf1a382be/assets/stack.svg" width="100%" alt="Stack principal" />
+<img src="https://raw.githubusercontent.com/guimaraesleiteg-png/guimaraesleiteg-png/50047a45c768a0df812eceaef4c03a55b4c1b72e/assets/stack.svg" width="100%" alt="Stack principal" />
 
-<img src="https://raw.githubusercontent.com/guimaraesleiteg-png/guimaraesleiteg-png/119896e287dc82a3c38d59262327fb7cf1a382be/assets/destaques.svg" width="100%" alt="Destaques" />
+<img src="https://raw.githubusercontent.com/guimaraesleiteg-png/guimaraesleiteg-png/50047a45c768a0df812eceaef4c03a55b4c1b72e/assets/destaques.svg" width="100%" alt="Destaques" />
 
-<img src="https://raw.githubusercontent.com/guimaraesleiteg-png/guimaraesleiteg-png/119896e287dc82a3c38d59262327fb7cf1a382be/assets/atividade.svg" width="100%" alt="Atividade de contribuições" />
+<img src="https://raw.githubusercontent.com/guimaraesleiteg-png/guimaraesleiteg-png/50047a45c768a0df812eceaef4c03a55b4c1b72e/assets/atividade.svg" width="100%" alt="Atividade de contribuições" />
 
 </div>
 
